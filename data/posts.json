@@ -1,0 +1,74 @@
+[
+  {
+    "id": "6fd6c8d7-80b8-4f2e-91ba-5d5a3d2fb85d",
+    "title": "90' Bicycle Kick Winner",
+    "creator": "Alex Carter",
+    "game": "Manchester City vs Real Madrid",
+    "hype": 48,
+    "hyped": false,
+    "viewed": false,
+    "epicClaimed": false,
+    "epicClaims": 21,
+    "views": 83,
+    "image": "https://images.unsplash.com/photo-1547347298-4074fc3086f0?auto=format&fit=crop&w=1400&q=80",
+    "categories": [
+      "Goal",
+      "Skill",
+      "Celebration"
+    ]
+  },
+  {
+    "id": "b8922fd5-7d1f-4c4b-90f4-2b0bb8e5b7d6",
+    "title": "Penalty Drama",
+    "creator": "Sarah Kim",
+    "game": "Arsenal vs Liverpool",
+    "hype": 45,
+    "hyped": false,
+    "viewed": false,
+    "epicClaimed": false,
+    "epicClaims": 59,
+    "views": 71,
+    "image": "https://images.unsplash.com/photo-1517927033932-b3d18e61fb3a?auto=format&fit=crop&w=800&q=80",
+    "categories": [
+      "Penalty",
+      "Goal",
+      "Crowd"
+    ]
+  },
+  {
+    "id": "f34bfe57-c4af-4878-b71b-847f870ecb3a",
+    "title": "Top Corner Rocket",
+    "creator": "Noah James",
+    "game": "Barcelona vs Bayern Munich",
+    "hype": 42,
+    "hyped": false,
+    "viewed": false,
+    "epicClaimed": false,
+    "epicClaims": 54,
+    "views": 66,
+    "image": "https://images.unsplash.com/photo-1517466787929-bc90951d0974?auto=format&fit=crop&w=800&q=80",
+    "categories": [
+      "Goal",
+      "Skill",
+      "Crowd"
+    ]
+  },
+  {
+    "id": "a72d9572-03df-4b96-9c16-94d98d6ec2f8",
+    "title": "Goalkeeper Masterclass",
+    "creator": "Emma",
+    "game": "Chelsea vs Juventus",
+    "hype": 1,
+    "hyped": false,
+    "viewed": false,
+    "epicClaimed": false,
+    "epicClaims": 0,
+    "views": 1,
+    "image": "https://images.unsplash.com/photo-1518604666860-9ed391f76460?auto=format&fit=crop&w=800&q=80",
+    "categories": [
+      "Save",
+      "Funny",
+      "Crowd"
+    ]
+  }
+]
